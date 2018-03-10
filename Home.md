@@ -1,6 +1,6 @@
 ## include studio
 
-![logo](https://github.com/youis11/Andro-Dunos-by-include-studio/blob/master/P1/Wiki%20images/logo%20include%20studio.jpg)
+"logo photo"
 
 ##  Snowy Days
 
