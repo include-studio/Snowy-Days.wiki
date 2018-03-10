@@ -1,6 +1,8 @@
 ## Genre, similar games & market positioning
 
+## Analysis of each level 
 
+## Gameplay
 
 ## Technical profile
 
